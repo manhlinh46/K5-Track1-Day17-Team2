@@ -1,8 +1,6 @@
 # Lab ngày 17 — Team2 · Case 2: Săn vé tự động
 
 **Thành viên:** Bùi Mạnh Linh (2A202603539), Vũ Đức Thắng (2A202603601). 
-
-
 ---
 
 ## 1. Case đã chọn
@@ -115,6 +113,6 @@
 
 | AI giúp gì | Ai dùng | Điểm sai hoặc hời hợt | Nhóm đã sửa thế nào |
 |---|---|---|---|
-| Soạn bản nháp Chặng 1 ([lab17_chang1_case2.md](lab17_chang1_case2.md)): gỡ solution thành capability, liệt kê actor, viết Pain A/B, bảng Evidence | `<tên>` | Situation và JTBD còn chung chung ("có kế hoạch đi một chặng, ngày còn linh hoạt"), khó dùng để hỏi về một lần đặt vé cụ thể. Pain B ("bất định về kế hoạch") quá rộng nên khó tách khỏi A khi phỏng vấn. | Viết lại thành tình huống cụ thể: về quê cuối tuần, đi tối thứ Sáu hoặc sáng thứ Bảy. Thu hẹp Pain B thành "đã thấy vé nhưng chờ người nhà xác nhận giờ đón". Thêm cách phân biệt A và B bằng hai mốc thời gian ([Chang1DatGiathuyet.md](Chang1DatGiathuyet.md)). |
+| Soạn bản nháp Chặng 1 (): gỡ solution thành capability, liệt kê actor, viết Pain A/B, bảng Evidence | `<tên>` | Situation và JTBD còn chung chung ("có kế hoạch đi một chặng, ngày còn linh hoạt"), khó dùng để hỏi về một lần đặt vé cụ thể. Pain B ("bất định về kế hoạch") quá rộng nên khó tách khỏi A khi phỏng vấn. | Viết lại thành tình huống cụ thể: về quê cuối tuần, đi tối thứ Sáu hoặc sáng thứ Bảy. Thu hẹp Pain B thành "đã thấy vé nhưng chờ người nhà xác nhận giờ đón". Thêm cách phân biệt A và B bằng hai mốc thời gian. |
 | Dựng khung Conversation Guide từ bảng Evidence và tổng hợp README | Bùi Mạnh Linh (Claude Code) | Guide dựng trước phỏng vấn nên chưa được thử với người thật. | `<Ghi lại các câu nhóm đã sửa sau phỏng vấn>` |
 | `<Lần dùng AI khác, nếu có>` | `<tên>` | `<…>` | `<…>` |
